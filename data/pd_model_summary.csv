@@ -1,0 +1,7 @@
+metric,value
+Number of borrowers,5000.0
+Observed default rate,0.059
+ROC-AUC,0.6452926025324663
+Average predicted PD,0.05915278097706032
+Minimum predicted PD,0.0066173924040107
+Maximum predicted PD,0.1051718991449086
